@@ -21,14 +21,11 @@ def act3():
     #integer variable
     boys = 34
     gorls = 20
-
     #float variable
-    myBalance = 10000.789
-
+    myBalance = 10000.78
     #string variable
     mySurname = "loveria"
     password = "siano123ay456"
-
     #boolean variable
     isHuman = True
 
@@ -70,32 +67,32 @@ def act7():
 
     n2 = eval(input("Enter a number --> "))
     total1 = total + n2
-    
+
     n2 = eval(input("Enter a number --> "))
     total = total1 + n2
-    
+
     n3 = eval(input("Enter a number --> "))
     total = total + n3
-    
+
     n4 = eval(input("Enter a number --> "))
     total = total + n4
-    
+
     n5 = eval(input("Enter a number --> "))
     total1 = total + n5
-    
+
     n6 = eval(input("Enter a number --> "))
     total = total + n6
-    
+
     n7 = eval(input("Enter a number --> "))
     total = total + n7
-    
+
     n8 = eval(input("Enter a number --> "))
     total = total + n8
-    
+
     n9 = eval(input("Enter a number --> "))
     total = total + n9
-    
-    
+
+
     print("The sum is ", total)
 
 def act8():
@@ -116,11 +113,11 @@ def act9():
     text2 = 'sample'
 #1
     print( x > y)
-    
+
     print(x < y)
-    
+
     print(x <= y)
-    
+
     print(x >= y)
 
     print(x == y)
@@ -177,7 +174,7 @@ def act13():
 
     if age >= 12 and is_employed == True:
         print("pd piru dipindi")
-    
+
 
     else: print("wala kang trabaho")
 
@@ -261,11 +258,11 @@ def act20():
 
         user = input("Please input username --->")
         password = getpass.getpass("Enter your password --->")
-    
+
         if user == u and password == p:
            print("LOGIN SUCCESSFULLY!")
            isLogin = True
-    
+
         else:
             print("PLASE TRY AGAIN")
             isLogin = False
@@ -548,52 +545,52 @@ def cc2():
     print("Money to deposit", money)
 
 def cc3():
-    Sender Name = input("Name of sender? --->")
-    Type of Item = input("Type of Item? --->")
-    Is Fragile= bool(input("Is it fragile? (Enter \"yes\" if yes, press Enter if no) --->"))
+    Sender_Name = input("Name of sender? --->")
+    Type_of_Item = input("Type of Item? --->")
+    Is_Fragile= bool(input("Is it fragile? (Enter \"yes\" if yes, press Enter if no) --->"))
     weight = float(input("What's the weight of the object? (in kg) --->"))
-    is express = bool(input("distance "in km) ---->"))
-    is international = bool(input(is it international? (Enter \"yes\" if yes, press Enter if no))
+    is_express = bool(input("distance ""in km ---->"))
+    is_international = input('Is it international? (Enter "yes" if yes, press Enter if no): ').strip().lower() == "yes"
 
 
 #Calculating base cost
 
-    base cost = (weight * 2.5) * (distance * .15)
+    base_cost = (weight * 2.5) * (distance * .15)
 
 #Free shipping
 
-    if weight <= 2 and distance >= 100 and is express == False and is international == False
- 	    print("Free Shipping!!")
- 	    Total = 0
+    if weight <= 2 and distance >= 100 and is_express == False and is_international == False:
+             print("Free Shipping!!")
+             Total = 0
 
 
 #International Express
 
-    elif is express == True and is express == True :
- 	    print("Package is International is applied")
- 	    Total = (base cost * 1.4) + 50
+    elif is_express == True and is_express == True :
+             print("Package is International is applied")
+             Total = base_cost * 1.4 + 50
 
 #Express or Heavy International
 
-    elif is express == True or (is_international == True and weight > 20) :
- 	    print("Package is Express or Heavy International is applied")
- 	    Total = (base_cost * 1.2) + 25
+    elif is_express == True or (is_international == True and weight > 20) :
+             print("Package is Express or Heavy International is applied")
+             Total = base_cost * 1.2 + 25
 
 #Oversized
 
     elif weight > 30 or distance > 1000 :
- 	    print("Oversized is aplied")
- 	    Total = base cost + 30
+             print("Oversized is aplied")
+             Total = base_cost + 30
 
 #Standard rate
 
     else: 
- 	    Total = base_cost
- 	    print("Standard rate is applied")
+             Total = base_cost
+             print("Standard rate is applied")
 
     print("--------------------------------------------------------")
-    print("Name of Sender", Sender Name)
-    print("Type of Item", Type of Item)
+    print("Name of Sender", Sender_Name)
+    print("Type of Item", Type_of_Item)
     print("Total Output : PHP ", Total)
 
 def cc4():
@@ -625,7 +622,7 @@ def cc6():
     for x in range(5):
         for y in range(x + 1):
             print(d, end= " ")
-               d = d + 1
+            d = d + 1
         print( )
 
 def cc7():
@@ -633,7 +630,7 @@ def cc7():
 
    for i in range(1, n + 1):
         print(" " * (n - i) + "* " * i)
-    for i in range(n - 1, 0, -1):
+   for i in range (n - 1, 0, -1):
         print(" " * (n - i) + "* " * i)
 
 def condi1():
@@ -661,7 +658,7 @@ if age <= 12:
     print(\"Travel for free.\")
 else:
     print(\"Pay for ticket.\")""")
-    
+
 def condi4():
     print("The \"IF-ELSE\" Statement")
     print("\nHow IT WORKS:\n")
@@ -701,7 +698,7 @@ def list1():
     fruits = ["apple", "banana", "cherry"]
 
     print(fruits)  # Output: ['apple', 'banana', 'cherry']''')
-    
+
 def list2():
     print("This Is Mixed-Type List")
     print("\nHow it Works:\n")
@@ -749,7 +746,7 @@ def op1():
     print(a * b)   # Multiplication: 30
     print(a / b)   # Division: 3.3333333333333335
     print(a % b)   # Modulus (Remainder): 1
-    print(a ** b)  # Exponentiation (Power): 1000
+    print(a ** b)  # Exponentiation
     print(a // b) # Floor Division: 3''')
 
 def op2():
@@ -797,7 +794,7 @@ def print3():
 print("World!")
 
 # Output: Hello World!''')
-    
+
 def print4():
     print("This Is Print with f-Strings")
     print("\nHow it Works:\n")
@@ -872,7 +869,7 @@ def ans():
         main_menu()
     else:
         raise SystemExit("Invalid Option")
-    
+
 def variables():
     while True:
         os.system('cls')
@@ -903,7 +900,7 @@ def variables():
             print("INVALID INPUT")
         print("\n\n")
         ans()
-    
+
 def print_statements():
     while True:
         os.system('cls')
@@ -914,7 +911,6 @@ def print_statements():
         print("Print with f-Strings   [4]")
         print("Escape Characters      [5]")
         print("---------EXIT--------- [0]")
-
         choice = int(input("Please Select A number: "))
         if choice == 1:
             print1()
@@ -934,7 +930,7 @@ def print_statements():
             print("INVALID INPUT")
         print("\n\n")
         ans()
-    
+
 def operators():
     while True:
         os.system('cls')
@@ -1012,7 +1008,7 @@ def lists():
             print("INVALID INPUT")
         print("\n\n")
         ans() 
-    
+
 
     #Conditional
 def conditional():
@@ -1104,7 +1100,7 @@ def activities():
 
 
         choice = int(input("Please Enter The Activity Number:  "))
-     
+
         if choice == 1:
             act1()
         elif choice == 2:
